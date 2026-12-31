@@ -35600,7 +35600,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -35632,7 +35632,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -35664,7 +35664,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -35696,7 +35696,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -35728,7 +35728,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -35760,7 +35760,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -35792,7 +35792,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -35824,7 +35824,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -35856,7 +35856,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -35888,7 +35888,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -35920,7 +35920,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -35952,7 +35952,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -35984,7 +35984,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36016,7 +36016,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36048,7 +36048,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36080,7 +36080,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36112,7 +36112,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36144,7 +36144,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36176,7 +36176,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36208,7 +36208,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36240,7 +36240,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36272,7 +36272,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36304,7 +36304,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36336,7 +36336,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36368,7 +36368,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36400,7 +36400,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36432,7 +36432,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36464,7 +36464,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36496,7 +36496,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36528,7 +36528,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36560,7 +36560,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36592,7 +36592,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36624,7 +36624,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36656,7 +36656,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36688,7 +36688,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36720,7 +36720,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36752,7 +36752,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36784,7 +36784,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36816,7 +36816,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36848,7 +36848,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36880,7 +36880,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36912,7 +36912,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36944,7 +36944,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -36976,7 +36976,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37008,7 +37008,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37040,7 +37040,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37072,7 +37072,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37104,7 +37104,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37136,7 +37136,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37168,7 +37168,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37200,7 +37200,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37232,7 +37232,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37264,7 +37264,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37296,7 +37296,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37328,7 +37328,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37360,7 +37360,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37392,7 +37392,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37424,7 +37424,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37456,7 +37456,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37488,7 +37488,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37520,7 +37520,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37552,7 +37552,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37584,7 +37584,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37616,7 +37616,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37648,7 +37648,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37680,7 +37680,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37712,7 +37712,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37744,7 +37744,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37776,7 +37776,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37808,7 +37808,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37840,7 +37840,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37872,7 +37872,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37904,7 +37904,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37936,7 +37936,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -37968,7 +37968,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38000,7 +38000,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38032,7 +38032,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38064,7 +38064,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38096,7 +38096,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38128,7 +38128,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38160,7 +38160,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38192,7 +38192,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38224,7 +38224,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38256,7 +38256,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38288,7 +38288,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38320,7 +38320,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38352,7 +38352,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38384,7 +38384,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38416,7 +38416,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38448,7 +38448,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38480,7 +38480,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38512,7 +38512,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38544,7 +38544,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38576,7 +38576,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38608,7 +38608,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38640,7 +38640,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38672,7 +38672,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38704,7 +38704,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38736,7 +38736,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38768,7 +38768,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38800,7 +38800,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38832,7 +38832,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38864,7 +38864,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38896,7 +38896,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38928,7 +38928,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38960,7 +38960,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -38992,7 +38992,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39024,7 +39024,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39056,7 +39056,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39088,7 +39088,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39120,7 +39120,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39152,7 +39152,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39184,7 +39184,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39216,7 +39216,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39248,7 +39248,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39280,7 +39280,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39312,7 +39312,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39344,7 +39344,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39376,7 +39376,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39408,7 +39408,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39440,7 +39440,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39472,7 +39472,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39504,7 +39504,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39536,7 +39536,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39568,7 +39568,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39600,7 +39600,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39632,7 +39632,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39664,7 +39664,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39696,7 +39696,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39728,7 +39728,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39760,7 +39760,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39792,7 +39792,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39824,7 +39824,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39856,7 +39856,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39888,7 +39888,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39920,7 +39920,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39952,7 +39952,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -39984,7 +39984,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40016,7 +40016,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40048,7 +40048,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40080,7 +40080,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40112,7 +40112,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40144,7 +40144,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40176,7 +40176,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40208,7 +40208,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40240,7 +40240,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40272,7 +40272,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40304,7 +40304,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40336,7 +40336,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40368,7 +40368,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40400,7 +40400,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40432,7 +40432,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40464,7 +40464,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40496,7 +40496,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40528,7 +40528,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40560,7 +40560,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40592,7 +40592,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40624,7 +40624,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40656,7 +40656,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40688,7 +40688,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40720,7 +40720,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40752,7 +40752,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40784,7 +40784,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40816,7 +40816,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40848,7 +40848,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40880,7 +40880,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40912,7 +40912,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40944,7 +40944,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -40976,7 +40976,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41008,7 +41008,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41040,7 +41040,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41072,7 +41072,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41104,7 +41104,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41136,7 +41136,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41168,7 +41168,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41200,7 +41200,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41232,7 +41232,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41264,7 +41264,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41296,7 +41296,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41328,7 +41328,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41360,7 +41360,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41392,7 +41392,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41424,7 +41424,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41456,7 +41456,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41488,7 +41488,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41520,7 +41520,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41552,7 +41552,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41584,7 +41584,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41616,7 +41616,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41648,7 +41648,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41680,7 +41680,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41712,7 +41712,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41744,7 +41744,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41776,7 +41776,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41808,7 +41808,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41840,7 +41840,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41872,7 +41872,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41904,7 +41904,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41936,7 +41936,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -41968,7 +41968,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42000,7 +42000,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42032,7 +42032,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42064,7 +42064,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42096,7 +42096,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42128,7 +42128,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42160,7 +42160,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42192,7 +42192,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42224,7 +42224,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42256,7 +42256,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42288,7 +42288,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42320,7 +42320,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42352,7 +42352,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42384,7 +42384,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42416,7 +42416,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42448,7 +42448,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42480,7 +42480,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42512,7 +42512,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42544,7 +42544,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42576,7 +42576,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42608,7 +42608,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42640,7 +42640,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42672,7 +42672,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42704,7 +42704,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42736,7 +42736,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42768,7 +42768,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42800,7 +42800,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42832,7 +42832,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42864,7 +42864,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42896,7 +42896,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42928,7 +42928,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42960,7 +42960,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -42992,7 +42992,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43024,7 +43024,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43056,7 +43056,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43088,7 +43088,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43120,7 +43120,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43152,7 +43152,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43184,7 +43184,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43216,7 +43216,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43248,7 +43248,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43280,7 +43280,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43312,7 +43312,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43344,7 +43344,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43376,7 +43376,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43408,7 +43408,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43440,7 +43440,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43472,7 +43472,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43504,7 +43504,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43536,7 +43536,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43568,7 +43568,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43600,7 +43600,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43632,7 +43632,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43664,7 +43664,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43696,7 +43696,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43728,7 +43728,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43760,7 +43760,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43792,7 +43792,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43824,7 +43824,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43856,7 +43856,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43888,7 +43888,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43920,7 +43920,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43952,7 +43952,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -43984,7 +43984,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44016,7 +44016,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44048,7 +44048,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44080,7 +44080,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44112,7 +44112,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44144,7 +44144,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44176,7 +44176,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44208,7 +44208,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44240,7 +44240,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44272,7 +44272,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44304,7 +44304,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44336,7 +44336,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44368,7 +44368,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44400,7 +44400,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44432,7 +44432,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44464,7 +44464,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44496,7 +44496,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44528,7 +44528,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44560,7 +44560,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44592,7 +44592,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44624,7 +44624,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44656,7 +44656,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
@@ -44688,7 +44688,7 @@
 	{
 	  f experience_value = 20;
 	  b is_selectable = true;
-	  f life = 150;
+	  f life = 150; f max_life = 150;
 	  f scale_base = 1.5;
 	}
 	[common]
