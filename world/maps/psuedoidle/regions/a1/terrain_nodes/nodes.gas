@@ -12,7 +12,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x033F39DE;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -49,7 +49,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x03886456;
-	  x mesh_guid = 0x00100506;
+	  x mesh_guid = 0x0010054D;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -74,7 +74,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x0695F6BF;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -111,7 +111,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x0776B7BC;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -172,7 +172,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x07BFFFDC;
-	  x mesh_guid = 0x00100A59;
+	  x mesh_guid = 0x00100A34;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -203,7 +203,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x092D5AFD;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -264,7 +264,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x0BF5B80F;
-	  x mesh_guid = 0x00100507;
+	  x mesh_guid = 0x0010054E;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -301,7 +301,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x0DD3A3EC;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -338,7 +338,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x0E2EAE37;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -399,7 +399,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x0EEEC66E;
-	  x mesh_guid = 0x00100A59;
+	  x mesh_guid = 0x00100A34;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -430,7 +430,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x0F5026DB;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -467,7 +467,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x113C6008;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -516,7 +516,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x16E50B6C;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -577,7 +577,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x18B1969B;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -638,7 +638,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x18E90461;
-	  x mesh_guid = 0x00100A59;
+	  x mesh_guid = 0x00100A34;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -669,7 +669,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x1E990026;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -730,7 +730,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x204AB0EA;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -767,7 +767,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x2066493D;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -828,7 +828,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x20990F4C;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -889,7 +889,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x20BA5FA3;
-	  x mesh_guid = 0x00100A59;
+	  x mesh_guid = 0x00100A34;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -920,7 +920,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x218A6F08;
-	  x mesh_guid = 0x00100A59;
+	  x mesh_guid = 0x00100A34;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -951,7 +951,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x24717146;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1012,7 +1012,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x26831CEF;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1073,7 +1073,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x27650C7C;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0xFFFFFFFF;
@@ -1134,7 +1134,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x28DFC318;
-	  x mesh_guid = 0x00100507;
+	  x mesh_guid = 0x0010054E;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1171,7 +1171,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x2EF0B36B;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1232,7 +1232,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x32428924;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1269,7 +1269,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x33623D63;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1330,7 +1330,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x3595CC18;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1367,7 +1367,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x361100DE;
-	  x mesh_guid = 0x00100506;
+	  x mesh_guid = 0x0010054D;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1392,7 +1392,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x36A503DF;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1429,7 +1429,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x3AA01D0C;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1466,7 +1466,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x3CCE8963;
-	  x mesh_guid = 0x00100507;
+	  x mesh_guid = 0x0010054E;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1503,7 +1503,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x43F7E6D9;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1564,7 +1564,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x4A21BADF;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1625,7 +1625,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x51399D64;
-	  x mesh_guid = 0x00100507;
+	  x mesh_guid = 0x0010054E;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1650,7 +1650,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x52F9BE3C;
-	  x mesh_guid = 0x00100506;
+	  x mesh_guid = 0x0010054D;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1675,7 +1675,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x54142BD1;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1712,7 +1712,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x5646C9EC;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1749,7 +1749,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x57DBF245;
-	  x mesh_guid = 0x00100507;
+	  x mesh_guid = 0x0010054E;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1786,7 +1786,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x583E7D87;
-	  x mesh_guid = 0x00100A59;
+	  x mesh_guid = 0x00100A34;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1817,7 +1817,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x59E360D9;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1878,7 +1878,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x5A62656B;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1915,7 +1915,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x5B707B34;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -1976,7 +1976,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x5BB1010B;
-	  x mesh_guid = 0x00100506;
+	  x mesh_guid = 0x0010054D;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2001,7 +2001,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x5D3427FE;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2062,7 +2062,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x5E1F7AA3;
-	  x mesh_guid = 0x00100A59;
+	  x mesh_guid = 0x00100A34;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2093,7 +2093,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x5EC1BAC5;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2154,7 +2154,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x5EC43BD3;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2215,7 +2215,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x6BC644F6;
-	  x mesh_guid = 0x00100506;
+	  x mesh_guid = 0x0010054D;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2240,7 +2240,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x6C02EA0D;
-	  x mesh_guid = 0x00100506;
+	  x mesh_guid = 0x0010054D;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2265,7 +2265,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x70E2C437;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2326,7 +2326,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x7518FBEF;
-	  x mesh_guid = 0x00100507;
+	  x mesh_guid = 0x0010054E;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2351,7 +2351,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x75767AB9;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2412,7 +2412,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x7744EDB2;
-	  x mesh_guid = 0x00100506;
+	  x mesh_guid = 0x0010054D;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2437,7 +2437,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x7A526C23;
-	  x mesh_guid = 0x00100506;
+	  x mesh_guid = 0x0010054D;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2462,7 +2462,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x7E376AD8;
-	  x mesh_guid = 0x00100506;
+	  x mesh_guid = 0x0010054D;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2487,7 +2487,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x7E42C25D;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2524,7 +2524,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x8D7D35A1;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2585,7 +2585,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x9218FE28;
-	  x mesh_guid = 0x00100507;
+	  x mesh_guid = 0x0010054E;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2622,7 +2622,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0x972D84FE;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2683,7 +2683,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xA383AD9B;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2744,7 +2744,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xA5A4C006;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2805,7 +2805,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xA645FE76;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2866,7 +2866,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xA68E1E58;
-	  x mesh_guid = 0x00100507;
+	  x mesh_guid = 0x0010054E;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2903,7 +2903,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xA778773F;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2940,7 +2940,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xAE9D5FCB;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -2977,7 +2977,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xAF79605D;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3038,7 +3038,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xB22D4A8A;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3075,7 +3075,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xB22EE16A;
-	  x mesh_guid = 0x00100506;
+	  x mesh_guid = 0x0010054D;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3100,7 +3100,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xB5D1EBDC;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3137,7 +3137,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xB88F25FF;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3174,7 +3174,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xB918FDFB;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3235,7 +3235,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xBD7B2706;
-	  x mesh_guid = 0x00100A59;
+	  x mesh_guid = 0x00100A34;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3266,7 +3266,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xBFC2918F;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3303,7 +3303,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xC012DDC1;
-	  x mesh_guid = 0x00100A59;
+	  x mesh_guid = 0x00100A34;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3334,7 +3334,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xC0212FE5;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3371,7 +3371,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xC310B485;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3408,7 +3408,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xC869B9F4;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3445,7 +3445,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xCC64BBC2;
-	  x mesh_guid = 0x00100A59;
+	  x mesh_guid = 0x00100A34;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3476,7 +3476,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xD011EB95;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3513,7 +3513,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xD438E869;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3550,7 +3550,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xD75D63BB;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3587,7 +3587,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xDB664D2C;
-	  x mesh_guid = 0x00100506;
+	  x mesh_guid = 0x0010054D;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3612,7 +3612,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xDDD45B3A;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3649,7 +3649,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xDF31734B;
-	  x mesh_guid = 0x00100506;
+	  x mesh_guid = 0x0010054D;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3674,7 +3674,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xE010C39C;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3711,7 +3711,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xE1D64434;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3748,7 +3748,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xE7420CB3;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3809,7 +3809,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xEA7B1938;
-	  x mesh_guid = 0x00100507;
+	  x mesh_guid = 0x0010054E;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3846,7 +3846,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xECF53B37;
-	  x mesh_guid = 0x00100A58;
+	  x mesh_guid = 0x00100A33;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3883,7 +3883,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xEECE19C8;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3944,7 +3944,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xF0219C72;
-	  x mesh_guid = 0x00100507;
+	  x mesh_guid = 0x0010054E;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
@@ -3981,7 +3981,7 @@
 	  b bounds_camera = true;
 	  b camera_fade = false;
 	  x guid = 0xF9ED1CCF;
-	  x mesh_guid = 0x001006AD;
+	  x mesh_guid = 0x001006B8;
 	  x nodelevel = 0xFFFFFFFF;
 	  x nodeobject = 0xFFFFFFFF;
 	  x nodesection = 0x00000001;
