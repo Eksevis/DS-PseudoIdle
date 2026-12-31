@@ -1,0 +1,18 @@
+[buyt]
+{
+	[text*]
+	{
+		choice = shop;
+		screen_text = "Don't question it. Buy gear.";
+	  f scroll_rate = 10.000000;
+	}
+}
+[hi]
+{
+	[text*]
+	{
+		choice = shop;
+		screen_text = "Buy";
+	  f scroll_rate = 10.000000;
+	}
+}
