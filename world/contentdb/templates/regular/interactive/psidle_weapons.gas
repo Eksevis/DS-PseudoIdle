@@ -17,7 +17,7 @@
 	{
 		allow_modifiers = false;
 		screen_name = "Rusty Bent Knife";
-		description = "In your defence, it was Great-great-great-Grandpa's!";
+		description = "In your defence, it was great-great-great-grandpa's!";
 		// description = "You really should've invested in a better knife...";
 	}
 	[gui]

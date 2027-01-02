@@ -2,12 +2,12 @@
 {
 	doc = "Light Boots";
 	specializes = base_boot;
-	aspect:gold_value = 5;
+	aspect:gold_value = 1;
 	[common]
 	{
 		is_pcontent_allowed = false;
 		screen_name = "Light Boots";
-		description = "These bring back memories of when your shoes were brand new!";
+		description = "These bring back old memories.";
 	}
 	[defend]
 	{
@@ -46,6 +46,7 @@
 	{
 	  b allow_modifiers = false;
 		screen_name = "Leather Boots";
+		description = "Comfy! Or at least for the first few hours.";
 	}
 	[defend]
 	{
@@ -85,6 +86,7 @@
 	{
 	  b allow_modifiers = false;
 		screen_name = "Leather Gloves";
+		description = "Much better without splinters!";
 	}
 	[defend]
 	{
@@ -125,6 +127,7 @@
 	  b allow_modifiers = false;
 		is_pcontent_allowed = false;
 		screen_name = "Healthy Boots";
+		description = "Finally something you could walk a day in.";
 	}
 	[defend]
 	{

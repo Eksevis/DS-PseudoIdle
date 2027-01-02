@@ -391,8 +391,8 @@
 			[gold*]
 			{
 				chance = 1.0;
-				max = 30;
-				min = 30;
+				max = 0;
+				min = 0;
 			}
         }
 	}
@@ -423,8 +423,8 @@
 			[gold*]
 			{
 				chance = 1.0;
-				max = 30;
-				min = 30;
+				max = 0;
+				min = 0;
 			}
         }
 	}
