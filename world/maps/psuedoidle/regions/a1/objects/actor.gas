@@ -87,39 +87,6 @@
 	  p position = -0.361225,0,0.638882,0x4a21badf;
 	}
 }
-[t:chicken_red,n:0x001002ec]
-{
-	[actor]
-	{
-		alignment = aa_evil;
-	}
-	[aspect]
-	{
-	  f experience_value = 20;
-	  b is_selectable = true;
-	  f life = 150;
-	  f max_life = 150;
-	  f scale_base = 1.5;
-	}
-	[common]
-	{
-		screen_name = "Red Chicken";
-	}
-	[defend]
-	{
-	  f damage_threshold = 20;
-	}
-	[mind]
-	{
-	  i flee_count = 0;
-	  b on_enemy_entered_weapon_engage_range_attack = true;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.632159,0,0.774838;
-	  p position = 4.91663,0,-17.3968,0x0776b7bc;
-	}
-}
 [t:psi_collab_ek_radicus,n:0x0010000d]
 {
 	[conversation]
@@ -141,6 +108,10 @@
 	{
 		alignment = aa_evil;
 	}
+	[aspect]
+	{
+	  f life = 150;
+	}
 	[mind]
 	{
 	  i flee_count = 0;
@@ -156,6 +127,10 @@
 	[actor]
 	{
 		alignment = aa_evil;
+	}
+	[aspect]
+	{
+	  f life = 300;
 	}
 	[mind]
 	{
@@ -174,7 +149,7 @@
 	}
 	[aspect]
 	{
-	  f life = 20;
+	  f life = 350;
 	  f scale_base = 0.8;
 	}
 	[mind]
