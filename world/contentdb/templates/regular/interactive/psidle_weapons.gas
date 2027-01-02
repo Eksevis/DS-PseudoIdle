@@ -75,6 +75,7 @@
 	{
 	  b allow_modifiers = false;
 		screen_name = "Blunt Dagger";
+		description = "It used to be able to kill a small animal";
 	}
 	[gui]
 	{
@@ -82,6 +83,62 @@
 		inventory_icon = b_gui_ig_i_w_dgr_001;
 		inventory_width = 1;
 		equip_requirements = melee:1;
+	}
+}
+[t:template,n:psi_cb_g_c_r_1h_fun]
+{
+	specializes = base_club;
+	doc = "rock_club";
+	[aspect]
+	{
+		model = m_w_clb_008;
+		gold_value = 43;
+	}
+	[attack]
+	{
+		damage_max = 15;
+		damage_min = 10;
+	}
+	[common]
+	{
+		allow_modifiers = false;
+		screen_name = "Rock Club";
+		description = "Crude, but works surprisingly well";
+	}
+	[gui]
+	{
+		inventory_height = 2;
+		inventory_icon = b_gui_ig_i_w_clb_008;
+		inventory_width = 1;
+		equip_requirements = melee:2;
+	}
+}
+[t:template,n:psi_cb_g_d_r_1h_avg]
+{
+	specializes = base_club;
+	doc = "spiked_club";
+	[aspect]
+	{
+		model = m_w_clb_004;
+		gold_value = 52;
+	}
+	[attack]
+	{
+		damage_max = 30;
+		damage_min = 20;
+	}
+	[common]
+	{
+        allow_modifiers = false;
+		screen_name = "Spiked Club";
+		description = "Primitive but deadly!";
+	}
+	[gui]
+	{
+		inventory_height = 2;
+		inventory_icon = b_gui_ig_i_w_clb_002;
+		inventory_width = 1;
+		equip_requirements = melee:3;
 	}
 }
 [t:template,n:psi_dg_g_c_1h_avg]
@@ -92,51 +149,25 @@
 	[aspect]
 	{
 		model = m_w_dag_001;
-		gold_value = 52;
+		gold_value = 75;
 	}
 	[attack]
 	{
 		attack_range = 0.5;
-	  f damage_max = 15.000000;
-	  f damage_min = 10.000000;
+	  f damage_max = 43;
+	  f damage_min = 36;
 	}
 	[common]
 	{
 	  b allow_modifiers = false;
 		screen_name = "Dagger";
+		description = "Has seen some action in a kerfuffle";
 	}
 	[gui]
 	{
 		inventory_height = 2;
 		inventory_icon = b_gui_ig_i_w_dgr_003;
 		inventory_width = 1;
-		equip_requirements = melee:2;
-	}
-}
-[t:template,n:psi_cb_g_c_r_1h_fun]
-{
-	specializes = base_club;
-	doc = "rock_club";
-	[aspect]
-	{
-		model = m_w_clb_008;
-		gold_value = 32;
-	}
-	[attack]
-	{
-		damage_max = 30;
-		damage_min = 20;
-	}
-	[common]
-	{
-		allow_modifiers = false;
-		screen_name = "Rock Club";
-	}
-	[gui]
-	{
-		inventory_height = 2;
-		inventory_icon = b_gui_ig_i_w_clb_008;
-		inventory_width = 1;
-		equip_requirements = melee:3;
+		equip_requirements = melee:4;
 	}
 }

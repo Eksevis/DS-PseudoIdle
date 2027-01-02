@@ -42,7 +42,8 @@
 					il_main = psi_dg_g_c_1h_fun;
 					il_main = psi_dg_g_c_1h_avg;
 					il_main = psi_cb_g_c_r_1h_fun;
-					il_main = psi_dg_g_d_1h_fun;a
+					il_main = psi_dg_g_d_1h_fun;
+					il_main = psi_gl_gl_le_f_g_c_avg_cut;a
 					max = 1;
 					min = 1;
 				}
@@ -54,6 +55,7 @@
 					il_main = psi_gl_gl_le_f_g_c_avg;
 					il_main = psi_bo_bo_le_f_g_c_healthy;
 					il_main = psi_bo_bo_le_light;
+					il_main = psi_cb_g_d_r_1h_avg;
 					il_main = psi_dex_ring-001;
 					max = 1;
 					min = 1;

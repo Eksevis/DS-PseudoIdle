@@ -168,8 +168,8 @@
 	specializes = base_idle_chicken;
 	[aspect]
 	{
-		life = 150;
-		max_life = 150;
+		life = 100;
+		max_life = 100;
 		experience_value = 15; 
 		f scale_base = 1.5;
 		[textures] { 0=b_c_na_ckn_red; }
