@@ -1,0 +1,35 @@
+[t:generator_generic,n:0x001000a8]
+{
+	[common]
+	{
+		[instance_triggers]
+		{
+			[*]
+			{
+				action* = send_world_message("we_req_activate",0x00000000,0f,"default","every",0);
+			  b can_self_destruct = true;
+				condition* = actor_within_bounding_box(10.000000,10.000000,10.000000,"on_every_enter");
+			  f delay = 0.000000;
+			  b flip_flop = false;
+			  b multi_player = true;
+			  b no_trig_bits = false;
+				occupants_group = ;
+			  f reset_duration = 0.000000;
+			  b single_player = true;
+			  b single_shot = false;
+			  b start_active = true;
+			}
+		}
+	}
+	[generator_basic]
+	{
+		child_template_name = "idle_chicken_grey";
+		msg_type = we_entered_world;
+	  i num_children_incubating = 999999999;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 1.65299,1.90735e-006,-0.853418,0x27650c7c;
+	}
+}
