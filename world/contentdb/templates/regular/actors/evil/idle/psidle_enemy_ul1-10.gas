@@ -91,7 +91,7 @@
 		outer_comfort_zone_range 					= 5.0;
 		personal_space_range 						= 0.4;
 		sight_range 								= 6.0;
-		flee_count									= 1000;
+		flee_count									= 1;
 	}
 }
 [t:template,n:idle_chicken_grey]
@@ -104,6 +104,7 @@
 		life = 10;
 		max_life = 10;
 		experience_value = 2; 
+		f scale_base = 1.15;
 		[textures] { 0=b_c_na_ckn_grey; }
 	}
 	[common]
@@ -117,6 +118,76 @@
 			}
 		}
 	}
+	[common] { screen_name = "Puny Chicken"; }
+	[inventory] { i gold = 1; }
+	[physics]
+	{
+		gib_gore_good = true;
+		break_effect = feathers_grey;
+		explode_when_killed = true;
+	}
+}
+[t:template,n:idle_chicken_white]
+{
+	category_name = "1W_ambients";
+	doc = "chicken_grey";
+	specializes = base_idle_chicken;
+	[aspect]
+	{
+		life = 50;
+		max_life = 50;
+		experience_value = 5; 
+		f scale_base = 1.25;
+		[textures] { 0=b_c_na_ckn_white; }
+	}
+	[common]
+	{
+		[template_triggers]
+		{
+			[*]
+			{
+				action* = call_sfx_script("feathers_flap_grey");
+				condition* = receive_world_message("we_anim_sfx",1);
+			}
+		}
+	}
+	[common] { screen_name = "Chicken"; }
+	[defend] { f damage_threshold = 8; }
+	[inventory] { i gold = 3; }
+	[physics]
+	{
+		gib_gore_good = true;
+		break_effect = feathers_grey;
+		explode_when_killed = true;
+	}
+}
+[t:template,n:idle_chicken_red]
+{
+	category_name = "1W_ambients";
+	doc = "chicken_grey";
+	specializes = base_idle_chicken;
+	[aspect]
+	{
+		life = 150;
+		max_life = 150;
+		experience_value = 2; 
+		f scale_base = 1.5;
+		[textures] { 0=b_c_na_ckn_red; }
+	}
+	[common]
+	{
+		[template_triggers]
+		{
+			[*]
+			{
+				action* = call_sfx_script("feathers_flap_grey");
+				condition* = receive_world_message("we_anim_sfx",1);
+			}
+		}
+	}
+	[common] { screen_name = "Red Chicken"; }
+	[defend] { f damage_threshold = 20; }
+	[inventory] { i gold = 10; }
 	[physics]
 	{
 		gib_gore_good = true;

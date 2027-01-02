@@ -1,0 +1,74 @@
+[t:trigger_generic,n:0x00100009]
+{
+	[common]
+	{
+		[instance_triggers]
+		{
+			[*]
+			{
+				action* = send_world_message("we_req_activate",0x001000A8,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00100119,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x0010011F,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x0010011D,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00100113,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x0010011E,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x0010011A,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x0010011B,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x0010011C,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00100120,0f,"default","every",0);
+			  b can_self_destruct = true;
+				condition* = actor_within_bounding_box(15.000000,0.500000,15.000000,"on_every_enter");
+			  f delay = 0.000000;
+			  b flip_flop = false;
+			  b multi_player = true;
+			  b no_trig_bits = false;
+				occupants_group = ;
+			  f reset_duration = 0.000000;
+			  b single_player = true;
+			  b single_shot = false;
+			  b start_active = true;
+			}
+		}
+	}
+	[placement]
+	{
+	  p position = 0.391346,0,-0.68975,0x27650c7c;
+	}
+}
+[t:trigger_generic,n:0x00100129]
+{
+	[common]
+	{
+		[instance_triggers]
+		{
+			[*]
+			{
+				action* = send_world_message("we_req_activate",0x00100112,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00100122,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00100123,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00100124,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00100125,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00100126,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00100127,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00100128,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00100129,0f,"default","every",0);
+				action* = send_world_message("we_req_activate",0x00100121,0f,"default","every",0);
+			  b can_self_destruct = true;
+				condition* = actor_within_bounding_box(15.000000,0.500000,15.000000,"on_every_enter");
+			  f delay = 0.000000;
+			  b flip_flop = false;
+			  b multi_player = true;
+			  b no_trig_bits = false;
+				occupants_group = ;
+			  f reset_duration = 0.000000;
+			  b single_player = true;
+			  b single_shot = false;
+			  b start_active = true;
+			}
+		}
+	}
+	[placement]
+	{
+	  p position = -2.1334,0,2.59889,0xeece19c8;
+	}
+}
