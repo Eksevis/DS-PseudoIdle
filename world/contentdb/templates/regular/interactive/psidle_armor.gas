@@ -67,7 +67,7 @@
 			{
 				alteration = alter_strength;
 				value = 1.5;
-				description = "+1 to Strength";
+				description = "+1.5 to Strength";
 				duration = #infinite;
 				is_permanent = true;
 				is_single_instance = false;
