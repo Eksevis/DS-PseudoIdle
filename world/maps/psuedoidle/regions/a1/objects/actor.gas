@@ -128,3 +128,42 @@
 	  p position = -2.47584,0,-0.88673,0x5f0fbeb9;
 	}
 }
+[t:deer_fawn,n:0x0010001b]
+{
+	[actor]
+	{
+		alignment = aa_evil;
+	}
+	[placement]
+	{
+	  q orientation = 0,5.96046e-008,0,1;
+	  p position = 0.678169,0,0.311347,0x98e858b2;
+	}
+}
+[t:deer_doe,n:0x0010001c]
+{
+	[actor]
+	{
+		alignment = aa_evil;
+	}
+	[placement]
+	{
+	  p position = -0.329437,0,3.56712,0x87443e4c;
+	}
+}
+[t:cow_brown,n:0x0010001e]
+{
+	[actor]
+	{
+		alignment = aa_evil;
+	}
+	[mind]
+	{
+	  b on_enemy_entered_weapon_engage_range_attack = true;
+	}
+	[placement]
+	{
+	  q orientation = 0,1,0,0;
+	  p position = -0.169735,1.90735e-006,-1.23207,0xd676fe40;
+	}
+}
