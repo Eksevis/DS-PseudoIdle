@@ -120,3 +120,11 @@
 	  p position = 4.91663,0,-17.3968,0x0776b7bc;
 	}
 }
+[t:psi_collab_ek_radicus,n:0x0010000d]
+{
+	[placement]
+	{
+	  q orientation = 0,0.707107,0,0.707107;
+	  p position = -2.47584,0,-0.88673,0x5f0fbeb9;
+	}
+}
