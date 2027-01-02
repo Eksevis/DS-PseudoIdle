@@ -1,4 +1,4 @@
-[t:template,n:bo_bo_le_light]
+[t:template,n:psi_nwb_bo_bo_le_light]
 {
 	doc = "Light Boots";
 	specializes = base_boot;
@@ -6,7 +6,7 @@
 	[common]
 	{
 		is_pcontent_allowed = false;
-		screen_name = "Light Boots";
+		screen_name = "Trash Worthy Boots";
 	}
 	[defend]
 	{
@@ -20,4 +20,5 @@
 		inventory_icon = b_gui_ig_i_a_boot_068;
 		inventory_width = 1;
 	}
+	magic:enchantment:description = "Why did you keep these?";
 }

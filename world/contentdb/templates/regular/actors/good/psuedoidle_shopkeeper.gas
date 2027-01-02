@@ -51,6 +51,8 @@
 				{
 					il_main = psi_bo_bo_le_f_g_c_avg;
 					il_main = psi_gl_gl_le_f_g_c_avg;
+					il_main = psi_bo_bo_le_f_g_c_healthy;
+					il_main = psi_bo_bo_le_light;
 					max = 1;
 					min = 1;
 				}
