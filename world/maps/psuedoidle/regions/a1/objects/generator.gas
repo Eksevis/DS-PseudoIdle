@@ -118,6 +118,156 @@
 	  p position = -0.619499,1.90735e-006,3.08281,0x972d84fe;
 	}
 }
+[t:generator_generic,n:0x00100122]
+{
+	[generator_basic]
+	{
+		child_template_name = "idle_chicken_white";
+	  i max_alive_children = 5;
+		msg_type = we_entered_world;
+	  i num_children_incubating = 999999999;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -0.947872,1.90735e-006,0.817103,0xe7420cb3;
+	}
+}
+[t:generator_generic,n:0x00100112]
+{
+	[generator_basic]
+	{
+		child_template_name = "idle_chicken_white";
+	  i max_alive_children = 5;
+		msg_type = we_entered_world;
+	  i num_children_incubating = 999999999;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 0.630505,1.90735e-006,0.934904,0x092d5afd;
+	}
+}
+[t:generator_generic,n:0x00100126]
+{
+	[generator_basic]
+	{
+		child_template_name = "idle_chicken_white";
+	  i max_alive_children = 5;
+		msg_type = we_entered_world;
+	  i num_children_incubating = 999999999;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -0.0277309,1.90735e-006,-0.706856,0x59e360d9;
+	}
+}
+[t:generator_generic,n:0x00100128]
+{
+	[generator_basic]
+	{
+		child_template_name = "idle_chicken_white";
+	  i max_alive_children = 5;
+		msg_type = we_entered_world;
+	  i num_children_incubating = 999999999;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 3.00568,1.90735e-006,3.60809,0x59e360d9;
+	}
+}
+[t:generator_generic,n:0x00100121]
+{
+	[generator_basic]
+	{
+		child_template_name = "idle_chicken_white";
+	  i max_alive_children = 5;
+		msg_type = we_entered_world;
+	  i num_children_incubating = 999999999;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 1.04024,1.90735e-006,-0.248426,0x16e50b6c;
+	}
+}
+[t:generator_generic,n:0x00100125]
+{
+	[generator_basic]
+	{
+		child_template_name = "idle_chicken_white";
+	  i max_alive_children = 5;
+		msg_type = we_entered_world;
+	  i num_children_incubating = 999999999;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 2.17775,1.90735e-006,-1.9382,0x43f7e6d9;
+	}
+}
+[t:generator_generic,n:0x00100123]
+{
+	[generator_basic]
+	{
+		child_template_name = "idle_chicken_white";
+	  i max_alive_children = 5;
+		msg_type = we_entered_world;
+	  i num_children_incubating = 999999999;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -0.214596,1.90735e-006,-2.59129,0x1e990026;
+	}
+}
+[t:generator_generic,n:0x001000eb]
+{
+	[generator_basic]
+	{
+		child_template_name = "idle_chicken_white";
+	  i max_alive_children = 5;
+		msg_type = we_entered_world;
+	  i num_children_incubating = 999999999;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = 0.00431442,1.90735e-006,0.734093,0xeece19c8;
+	}
+}
+[t:generator_generic,n:0x00100127]
+{
+	[generator_basic]
+	{
+		child_template_name = "idle_chicken_white";
+	  i max_alive_children = 5;
+		msg_type = we_entered_world;
+	  i num_children_incubating = 999999999;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -2.333,1.90735e-006,1.44051,0x33623d63;
+	}
+}
+[t:generator_generic,n:0x00100124]
+{
+	[generator_basic]
+	{
+		child_template_name = "idle_chicken_white";
+	  i max_alive_children = 5;
+		msg_type = we_entered_world;
+	  i num_children_incubating = 999999999;
+	}
+	[placement]
+	{
+	  q orientation = 0,-0.707107,0,0.707107;
+	  p position = -1.33783,1.90735e-006,-0.277687,0x0e2eae37;
+	}
+}
 [t:generator_generic,n:0x0010011c]
 {
 	[generator_basic]
@@ -146,155 +296,5 @@
 	{
 	  q orientation = 0,-0.707107,0,0.707107;
 	  p position = -0.582588,1.90735e-006,0.363596,0xa5a4c006;
-	}
-}
-[t:generator_generic,n:0x001000eb]
-{
-	[generator_basic]
-	{
-		child_template_name = "idle_chicken_white";
-	  i max_alive_children = 5;
-		msg_type = we_entered_world;
-	  i num_children_incubating = 999999999;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.707107,0,0.707107;
-	  p position = 0.00431442,1.90735e-006,0.734093,0xeece19c8;
-	}
-}
-[t:generator_generic,n:0x00100112]
-{
-	[generator_basic]
-	{
-		child_template_name = "idle_chicken_white";
-	  i max_alive_children = 5;
-		msg_type = we_entered_world;
-	  i num_children_incubating = 999999999;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.707107,0,0.707107;
-	  p position = 0.630505,1.90735e-006,0.934904,0x092d5afd;
-	}
-}
-[t:generator_generic,n:0x00100121]
-{
-	[generator_basic]
-	{
-		child_template_name = "idle_chicken_white";
-	  i max_alive_children = 5;
-		msg_type = we_entered_world;
-	  i num_children_incubating = 999999999;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.707107,0,0.707107;
-	  p position = 1.04024,1.90735e-006,-0.248426,0x16e50b6c;
-	}
-}
-[t:generator_generic,n:0x00100122]
-{
-	[generator_basic]
-	{
-		child_template_name = "idle_chicken_white";
-	  i max_alive_children = 5;
-		msg_type = we_entered_world;
-	  i num_children_incubating = 999999999;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.707107,0,0.707107;
-	  p position = -0.947872,1.90735e-006,0.817103,0xe7420cb3;
-	}
-}
-[t:generator_generic,n:0x00100123]
-{
-	[generator_basic]
-	{
-		child_template_name = "idle_chicken_white";
-	  i max_alive_children = 5;
-		msg_type = we_entered_world;
-	  i num_children_incubating = 999999999;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.707107,0,0.707107;
-	  p position = -0.214596,1.90735e-006,-2.59129,0x1e990026;
-	}
-}
-[t:generator_generic,n:0x00100124]
-{
-	[generator_basic]
-	{
-		child_template_name = "idle_chicken_white";
-	  i max_alive_children = 5;
-		msg_type = we_entered_world;
-	  i num_children_incubating = 999999999;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.707107,0,0.707107;
-	  p position = -1.33783,1.90735e-006,-0.277687,0x0e2eae37;
-	}
-}
-[t:generator_generic,n:0x00100125]
-{
-	[generator_basic]
-	{
-		child_template_name = "idle_chicken_white";
-	  i max_alive_children = 5;
-		msg_type = we_entered_world;
-	  i num_children_incubating = 999999999;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.707107,0,0.707107;
-	  p position = 2.17775,1.90735e-006,-1.9382,0x43f7e6d9;
-	}
-}
-[t:generator_generic,n:0x00100126]
-{
-	[generator_basic]
-	{
-		child_template_name = "idle_chicken_white";
-	  i max_alive_children = 5;
-		msg_type = we_entered_world;
-	  i num_children_incubating = 999999999;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.707107,0,0.707107;
-	  p position = -0.0277309,1.90735e-006,-0.706856,0x59e360d9;
-	}
-}
-[t:generator_generic,n:0x00100127]
-{
-	[generator_basic]
-	{
-		child_template_name = "idle_chicken_white";
-	  i max_alive_children = 5;
-		msg_type = we_entered_world;
-	  i num_children_incubating = 999999999;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.707107,0,0.707107;
-	  p position = -2.333,1.90735e-006,1.44051,0x33623d63;
-	}
-}
-[t:generator_generic,n:0x00100128]
-{
-	[generator_basic]
-	{
-		child_template_name = "idle_chicken_white";
-	  i max_alive_children = 5;
-		msg_type = we_entered_world;
-	  i num_children_incubating = 999999999;
-	}
-	[placement]
-	{
-	  q orientation = 0,-0.707107,0,0.707107;
-	  p position = 3.00568,1.90735e-006,3.60809,0x59e360d9;
 	}
 }

@@ -16,3 +16,13 @@
 	  f scroll_rate = 10.000000;
 	}
 }
+[shop]
+{
+	[text*]
+	{
+		choice = shop;
+	  i order = 1;
+		screen_text = "Welcome. You got anything to sell. To buy?";
+	  f scroll_rate = 10.000000;
+	}
+}
