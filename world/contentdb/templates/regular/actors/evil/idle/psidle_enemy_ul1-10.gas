@@ -170,7 +170,7 @@
 	{
 		life = 150;
 		max_life = 150;
-		experience_value = 2; 
+		experience_value = 5; 
 		f scale_base = 1.5;
 		[textures] { 0=b_c_na_ckn_red; }
 	}
