@@ -384,7 +384,7 @@
 		[equipment]
 		{
         	 es_weapon_hand=dg_g_d_1h_fun;
-             es_feet = bo_bo_le_light;
+             es_feet = psi_nwb_bo_bo_le_light;
              es_spellbook = book_glb_magic_01;
 
 		}
@@ -418,7 +418,7 @@
 		[equipment]
 		{
 			 es_weapon_hand=dg_g_d_1h_fun;
-             es_feet = bo_bo_le_light;
+             es_feet = psi_nwb_bo_bo_le_light;
 			 es_spellbook = book_glb_magic_01;
 
 		}
