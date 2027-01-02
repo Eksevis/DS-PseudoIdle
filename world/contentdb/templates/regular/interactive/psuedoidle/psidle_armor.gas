@@ -2,6 +2,7 @@
 {
 	doc = "Leather Boots";
 	specializes = base_boot;
+	[aspect] { gold_value = 10; }
 	[common]
 	{
 	  b allow_modifiers = false;
@@ -21,11 +22,27 @@
 		inventory_width = 1;
 		equip_requirements = melee:1;
 	}
+	[magic]
+	{
+		[enchantments]
+		{
+			[*]
+			{
+				alteration = alter_strength;
+				value = 1;
+				description = "+1 to Strength";
+				duration = #infinite;
+				is_permanent = true;
+				is_single_instance = false;
+			}
+		}
+	}
 }
 [t:template,n:psi_gl_gl_le_f_g_c_avg]
 {
 	doc = "Leather Gloves";
 	specializes = base_glove;
+	[aspect] { gold_value = 10; }
 	[common]
 	{
 	  b allow_modifiers = false;
@@ -45,3 +62,19 @@
 		inventory_width = 1;
 		equip_requirements = melee:2;
 	}
+	[magic]
+	{
+		[enchantments]
+		{
+			[*]
+			{
+				alteration = alter_strength;
+				value = 1;
+				description = "+1 to Strength";
+				duration = #infinite;
+				is_permanent = true;
+				is_single_instance = false;
+			}
+		}
+	}
+}
