@@ -383,10 +383,8 @@
 	{
 		[equipment]
 		{
-        	 es_weapon_hand=dg_g_d_1h_fun;
+        	 es_weapon_hand= psi_dg_g_c_1h_low;
              es_feet = psi_nwb_bo_bo_le_light;
-             es_spellbook = book_glb_magic_01;
-
 		}
         [pcontent]
         {
@@ -417,10 +415,8 @@
 	{
 		[equipment]
 		{
-			 es_weapon_hand=dg_g_d_1h_fun;
+			 es_weapon_hand = psi_dg_g_c_1h_low;
              es_feet = psi_nwb_bo_bo_le_light;
-			 es_spellbook = book_glb_magic_01;
-
 		}
         [pcontent]
         {

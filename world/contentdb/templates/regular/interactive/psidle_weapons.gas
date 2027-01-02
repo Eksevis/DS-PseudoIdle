@@ -1,3 +1,60 @@
+[t:template,n:psi_dg_g_c_1h_low]
+{
+	category_name = "weapon";
+	doc = "Rusty Dagger";
+	specializes = base_dagger;
+	[aspect]
+	{
+		model = m_w_dag_002;
+	}
+	[attack]
+	{
+		attack_range = 0.5;
+	  f damage_max = 4;
+	  f damage_min = 1;
+	}
+	[common]
+	{
+		allow_modifiers = false;
+		screen_name = "Rusty Bent Knife";
+		description = "In your defence, it was Great-great-great-Grandpa's!";
+		// description = "You really should've invested in a better knife...";
+	}
+	[gui]
+	{
+		inventory_height = 2;
+		inventory_icon = b_gui_ig_i_w_dgr_002;
+		inventory_width = 1;
+	}
+}
+[t:template,n:psi_dg_g_d_1h_fun]
+{
+	category_name = "weapon";
+	doc = "Knife";
+	specializes = base_dagger;
+	[aspect]
+	{
+		model = m_w_dag_003;
+	}
+	[attack]
+	{
+		attack_range = 0.5;
+		damage_max = 5;
+		damage_min = 3;
+	}
+	[common]
+	{
+		is_pcontent_allowed = false;
+		screen_name = "Knife";
+		description = "Ahh.. much better!";
+	}
+	[gui]
+	{
+		inventory_height = 2;
+		inventory_icon = b_gui_ig_i_w_dgr_007;
+		inventory_width = 1;
+	}
+}
 [t:template,n:psi_dg_g_c_1h_fun]
 {
 	category_name = "weapon";
